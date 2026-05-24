@@ -1,59 +1,81 @@
-# FinanceflowAngular
+﻿# FinanceFlow CAIXAVERSO
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+FinanceFlow CAIXAVERSO é um aplicativo financeiro desenvolvido em Angular 21 para gerenciar lançamentos, monitorar metas e visualizar projeções de gastos.
 
-## Development server
+## Visão geral
 
-To start a local development server, run:
+A aplicação é composta por páginas roteadas e separadas:
 
-```bash
-ng serve
-```
+- `/dashboard` — painel com indicadores e previsão de gastos
+- `/lancamentos` — extrato de lançamentos e formulário de cadastro
+- `/metas` — metas financeiras e perfil de investimento
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+O projeto utiliza:
 
-## Code scaffolding
+- Angular 21 com componentes standalone
+- `@angular/router` com `provideRouter(routes)`
+- `localStorage` para persistência de dados via `PersistenciaService`
+- serviços com RxJS para estado reativo e cálculos financeiros
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Estrutura do projeto
 
-```bash
-ng generate component component-name
-```
+- `src/app/app.ts` — componente raiz e shell da aplicação
+- `src/app/app.routes.ts` — configuração de rotas
+- `src/app/pages/` — páginas principais (`dashboard`, `lancamentos`, `metas`)
+- `src/app/services/` — serviços de persistência, lançamentos e cálculo de metas
+- `src/app/components/` — componentes reutilizáveis de interface
+- `src/app/models/` — modelos de dados para lançamentos
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Como executar localmente
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Clone o repositório:
 
 ```bash
-ng test
+git clone https://github.com/LastUktena/FinanceFlow-CAIXAVERSO.git
+cd FinanceFlow-CAIXAVERSO/financeflow-angular
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Instale as dependências:
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Inicie o servidor de desenvolvimento:
 
-## Additional Resources
+```bash
+npm start
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Abra o navegador em:
+
+```text
+http://localhost:4200/
+```
+
+## Comandos úteis
+
+- `npm start` — inicia o servidor de desenvolvimento
+- `npm run build` — gera o build de produção em `dist/`
+- `npm test` — executa os testes configurados pelo Angular CLI
+
+## Conexão rápida para outros desenvolvedores
+
+1. Certifique-se de ter Node.js e npm instalados.
+2. Rode `npm install` para baixar dependências.
+3. Use `npm start` para iniciar o app localmente.
+4. Abra `http://localhost:4200/` no navegador.
+5. Para alterar rotas, edite `src/app/app.routes.ts`.
+6. Para adicionar novas páginas, crie arquivos em `src/app/pages/` e adicione as rotas correspondentes.
+
+## Boas práticas para contribuição
+
+- Não comite `node_modules` ou `dist/`.
+- Edite estilos em `src/styles.css` e `src/app/app.css`.
+- Mantenha a lógica de persistência em `src/app/services/persistencia.service.ts`.
+- Reutilize `perfil$` e os serviços de lançamentos/metas em vez de duplicar estado.
+
+## Observações
+
+- O `.gitignore` já está configurado para ignorar dependências e arquivos temporários.
+- A estrutura atual já suporta navegação entre páginas e persistência de dados no navegador.
