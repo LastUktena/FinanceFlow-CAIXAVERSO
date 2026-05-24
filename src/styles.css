@@ -1,0 +1,119 @@
+/* =============================================
+   DESIGN TOKENS — Fonte Única de Verdade Visual
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+:root {
+  /* Paleta Principal */
+  --cor-primaria: #005ca9;
+  --cor-secundaria: #0072ce;
+  --cor-atencao: #f39200;
+  --cor-fundo: #f8f9fa;
+  --cor-superficie: #ffffff;
+  --cor-texto-base: #333333;
+  --cor-borda: #e5e7eb;
+
+  /* Derivados Semânticos */
+  --cor-primaria-10: rgba(0, 92, 169, 0.1);
+  --cor-primaria-20: rgba(0, 92, 169, 0.2);
+  --cor-atencao-10: rgba(243, 146, 0, 0.1);
+  --cor-atencao-20: rgba(243, 146, 0, 0.2);
+  --cor-erro: #dc2626;
+  --cor-sucesso: #16a34a;
+  --cor-texto-muted: #6b7280;
+  --cor-texto-leve: #9ca3af;
+  --cor-zebra: rgba(0, 0, 0, 0.025);
+  --cor-hover: rgba(0, 92, 169, 0.04);
+
+  /* Tipografia */
+  --font-display: 'Futura', 'Arial', sans-serif;
+  --font-corpo: 'Arial', 'DM Sans', sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  /* Escala Tipográfica */
+  --text-xs: 0.7rem;
+  --text-sm: 0.813rem;
+  --text-base: 0.938rem;
+  --text-md: 1.063rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.625rem;
+
+  /* Espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Bordas */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 4px 12px rgba(0, 92, 169, 0.12), 0 8px 32px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 16px 64px rgba(0, 0, 0, 0.18);
+  --shadow-input: 0 0 0 3px rgba(0, 92, 169, 0.18);
+  --shadow-atencao: 0 0 0 3px rgba(243, 146, 0, 0.22);
+
+  /* Transições */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 420ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layout */
+  --largura-max: 1100px;
+  --altura-header: 64px;
+}
+
+/* ── Reset & Base ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-corpo);
+  font-size: var(--text-base);
+  color: var(--cor-texto-base);
+  background: var(--cor-fundo);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Scrollbar customizado */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cor-borda);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cor-texto-muted);
+}
